@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ilocos Tourist Spots</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!--
+    Group 2:
+    Section: DIT 2-2
+    Theme: Tourist Spots
+    Members and roles:
+      - Project Lead: Juan DeManuel
+      - HTML Builder: Mariela Tundag
+      - CSS Stylist: John Paul Bernardino
+      - Layout Engineer: Christine Tobias
+      - Content & QA: Liean Arkielle Libang
+  -->
+
+  <!-- PAGE BANNER (nav sits on top of the hero image) -->
+  <header id="hero">
+    <nav>
+      <h1 class="logo">Lakbay Ilocos</h1>
+      <div class="nav-links">
+        <a href="#about">About</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#schedule">Schedule</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <span class="nav-location">&#9906; Ilocos Region, Philippines</span>
+    </nav>
+
+    <div class="hero-text">
+      <h2>It's more fun in Ilocos</h2>
+      <p>"Where Heritage Meets Adventure, and Every Journey Tells a Story."</p>
+    </div>
+  </header>
+
+  <main>
+    <!-- ABOUT: 3 columns -->
+    <section id="about" class="container">
+      <div class="about-left">
+        <p class="label">About Lakbay Ilocos</p>
+        <h2 class="big-title">A Journey Through Heritage</h2>
+        <p>Lakbay Ilocos is a tourism website that showcases the beautiful destinations, rich history, and vibrant culture of the Ilocos Region.</p>
+        <p>The region is home to <mark>two UNESCO World Heritage Sites</mark>: the historic city of <em>Vigan</em> and the Baroque <em>Paoay Church</em>.</p>
+
+        <div class="stats">
+          <div><strong>100+</strong><span>Tourist spots</span></div>
+          <div><strong>4</strong><span>Provinces</span></div>
+          <div><strong>2</strong><span>UNESCO sites</span></div>
+          <div><strong>400+</strong><span>Years of history</span></div>
+        </div>
+
+        <a href="#gallery" class="btn">Explore spots</a>
+      </div>
+
+      <div class="about-collage">
+        <img class="img-a" src="images/photo1.jpg" alt="San Agustin Church in Paoay">
+        <img class="img-b" src="images/photo2.jpg" alt="Calle Crisologo in Vigan">
+        <img class="img-c" src="images/photo3.jpg" alt="Bangui Windmills">
+        <div class="badge">Embrace the tradition</div>
+      </div>
+
+      <div class="about-right">
+        <h3>Authentic Culture and Charm, Where History Comes Alive</h3>
+        <p>From centuries-old churches to refreshing waterfalls and charming heritage streets, Lakbay Ilocos brings every travel experience closer to visitors.</p>
+        <p>Planning a trip? Visit the <a class="text-link" href="https://www.tourism.gov.ph" target="_blank" rel="noopener">Department of Tourism website</a> for travel advisories and more destinations.</p>
+        <ul class="checklist">
+          <li>Historical landmarks</li>
+          <li>Breathtaking natural attractions</li>
+          <li>Traditional Ilocano customs</li>
+          <li>Authentic local delicacies</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- FULL-WIDTH BANNER -->
+    <section id="banner">
+      <p class="label">Discover Ilocos</p>
+      <h2>Endless beauty, timeless heritage</h2>
+      <p>Sand dunes, windmills, cobblestone streets and golden sunsets — all in one region.</p>
+      <a href="#schedule" class="btn btn-outline">View schedule</a>
+    </section>
+
+    <!-- GALLERY (grid of cards) -->
+    <section id="gallery" class="container">
+      <div class="gallery-head">
+        <p class="label">Why Ilocos</p>
+        <h2 class="big-title">Perfect Destination for Every Traveler</h2>
+      </div>
+
+      <div class="card">
+        <img src="images/photo4.jpg" alt="Aw-Awasen Falls">
+        <h3>Natural wonders</h3>
+        <p>Waterfalls, sand dunes and clear beaches.</p>
+      </div>
+      <div class="card">
+        <img src="images/photo5.jpg" alt="Calle Crisologo in Vigan at night">
+        <h3>Heritage towns</h3>
+        <p>Spanish-era houses and streets you can walk through.</p>
+      </div>
+      <div class="card">
+        <img src="images/photo6.jpg" alt="Ilocos empanada, longganisa and pinakbet">
+        <h3>Local flavors</h3>
+        <p>Empanada, bagnet, pinakbet and more Ilocano favorites.</p>
+      </div>
+    </section>
+
+    <!-- SCHEDULE -->
+    <section id="schedule" class="container">
+      <h2 class="big-title">Schedule</h2>
+      <table>
+        <tr><th>Day</th><th>Time</th><th>Destination</th><th>Activity</th></tr>
+        <tr><td>Day 1</td><td>8:00 AM</td><td>Paoay Church</td><td>Heritage church tour</td></tr>
+        <tr><td>Day 1</td><td>2:00 PM</td><td>Paoay Sand Dunes</td><td>4x4 ride and sandboarding</td></tr>
+        <tr><td>Day 2</td><td>9:00 AM</td><td>Bangui Windmills</td><td>Sightseeing and photos</td></tr>
+        <tr><td>Day 2</td><td>1:00 PM</td><td>Kapurpurawan Rock Formation</td><td>Nature walk</td></tr>
+        <tr><td>Day 3</td><td>10:00 AM</td><td>Calle Crisologo, Vigan</td><td>Kalesa ride and food trip</td></tr>
+      </table>
+    </section>
+  </main>
+
+  <footer id="contact">
+    <p>Contact: <a href="mailto:ilocostouristspots@gmail.com">ilocostouristspots@gmail.com</a></p>
+    <p><small>&copy; 2026 DIT22GROUP2. Photos from <a class="text-link" href="https://unsplash.com" target="_blank" rel="noopener">Unsplash</a> and <a class="text-link" href="https://www.pexels.com" target="_blank" rel="noopener">Pexels</a>.</small></p>
+  </footer>
+</body>
+</html>
