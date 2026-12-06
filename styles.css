@@ -394,17 +394,6 @@ tr:hover td {
   font: inherit;
 }
 
-.form-status {
-  max-width: 640px;
-  margin: 14px auto 0;
-  text-align: center;
-  font-size: 0.9rem;
-}
-
-.form-status:empty {
-  display: none;
-}
-
 /* ---------- FOOTER ---------- */
 footer {
   margin-top: auto;
