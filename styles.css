@@ -204,6 +204,18 @@ nav h1 {
   border-radius: 10px;
   font-weight: bold;
   z-index: 3;
+  animation: badgeFloat 4s ease-in-out infinite;
+}
+
+@keyframes badgeFloat {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .badge {
+    animation: none;
+  }
 }
 
 .about-left p,
@@ -250,6 +262,17 @@ mark {
   color: var(--cream);
   text-align: center;
   padding: 90px 20px;
+}
+
+#banner .label::before {
+  content: "";
+  display: inline-block;
+  width: 0.5em;
+  height: 0.5em;
+  margin: 0 0.65em 0.1em 0;
+  background-color: var(--cream);
+  transform: rotate(45deg);
+  vertical-align: middle;
 }
 
 #banner h2 {
@@ -308,6 +331,78 @@ th {
 
 tr:hover td {
   background-color: var(--green-light);
+}
+
+/* ---------- CONTACT ---------- */
+.contact-section {
+  padding-top: 20px;
+}
+
+.contact-section > .label,
+.contact-section > .big-title,
+.contact-description {
+  text-align: center;
+}
+
+.contact-description {
+  margin-bottom: 24px;
+}
+
+.contact-form {
+  display: grid;
+  gap: 16px;
+  max-width: 640px;
+  margin: 0 auto;
+  padding: 24px;
+  background-color: var(--white);
+  border-radius: 10px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
+}
+
+.contact-form label {
+  display: grid;
+  gap: 6px;
+  font-size: 0.9rem;
+  font-weight: bold;
+}
+
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid var(--green-light);
+  border-radius: 6px;
+  background-color: var(--cream);
+  color: var(--green);
+  font: inherit;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+  outline: 2px solid var(--green);
+  outline-offset: 2px;
+}
+
+.contact-form textarea {
+  resize: vertical;
+}
+
+.contact-form .btn {
+  justify-self: start;
+  border: 0;
+  cursor: pointer;
+  font: inherit;
+}
+
+.form-status {
+  max-width: 640px;
+  margin: 14px auto 0;
+  text-align: center;
+  font-size: 0.9rem;
+}
+
+.form-status:empty {
+  display: none;
 }
 
 /* ---------- FOOTER ---------- */
