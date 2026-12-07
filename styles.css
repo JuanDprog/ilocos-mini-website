@@ -298,6 +298,13 @@ mark {
   padding: 16px;
   border-radius: 10px;
   box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
+  overflow: hidden;
+  transition: transform 0.35s ease, box-shadow 0.35s ease;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 14px 28px rgba(47, 93, 80, 0.18);
 }
 
 .card img {
@@ -305,6 +312,45 @@ mark {
   height: 200px;
   border-radius: 8px;
   margin-bottom: 12px;
+  transition: transform 0.45s ease, filter 0.35s ease;
+}
+
+.card:hover img {
+  transform: scale(1.04);
+  filter: brightness(1.05) saturate(1.08);
+}
+
+.card h3 {
+  transition: color 0.3s ease, transform 0.35s ease;
+}
+
+.card:hover h3 {
+  color: var(--green-dark);
+  transform: translateX(6px);
+}
+
+.card p {
+  transition: transform 0.35s ease;
+}
+
+.card:hover p {
+  transform: translateX(6px);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .card,
+  .card img,
+  .card h3,
+  .card p {
+    transition: none;
+  }
+
+  .card:hover,
+  .card:hover img,
+  .card:hover h3,
+  .card:hover p {
+    transform: none;
+  }
 }
 
 /* ---------- SCHEDULE ---------- */
